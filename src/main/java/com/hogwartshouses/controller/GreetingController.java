@@ -1,4 +1,4 @@
-package com.codecool.hogwartshouses.controller;
+package com.hogwartshouses.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

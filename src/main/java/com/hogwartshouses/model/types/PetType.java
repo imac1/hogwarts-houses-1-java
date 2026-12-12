@@ -1,4 +1,4 @@
-package com.codecool.hogwartshouses.model.types;
+package com.hogwartshouses.model.types;
 
 public enum PetType {
     CAT,

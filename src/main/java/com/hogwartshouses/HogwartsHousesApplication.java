@@ -1,4 +1,4 @@
-package com.codecool.hogwartshouses;
+package com.hogwartshouses;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

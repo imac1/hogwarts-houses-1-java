@@ -1,4 +1,4 @@
-package com.codecool.hogwartshouses;
+package com.hogwartshouses;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

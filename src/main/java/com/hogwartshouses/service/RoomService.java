@@ -1,6 +1,6 @@
-package com.codecool.hogwartshouses.service;
+package com.hogwartshouses.service;
 
-import com.codecool.hogwartshouses.service.DAO.RoomDAO;
+import com.hogwartshouses.service.DAO.RoomDAO;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

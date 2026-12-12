@@ -1,6 +1,6 @@
-package com.codecool.hogwartshouses.service.DAO;
+package com.hogwartshouses.service.DAO;
 
-import com.codecool.hogwartshouses.model.Room;
+import com.hogwartshouses.model.Room;
 import org.springframework.stereotype.Repository;
 
 import java.util.Set;
