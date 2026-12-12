@@ -1,0 +1,17 @@
+h2 {
+    font-family: sans-serif;
+    font-size: 1.5em;
+    text-transform: uppercase;
+    color: black;
+}
+
+strong {
+    font-weight: 700;
+    background-color: yellow;
+    color: black;
+}
+
+p {
+    font-family: sans-serif;
+    color: black;
+}

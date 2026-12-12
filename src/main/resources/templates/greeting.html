@@ -3,9 +3,36 @@
 <head>
     <title>Hogwarts Houses</title>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
-    <link th:href="@{/css/greeting.css}" rel="stylesheet" />
+    <link th:href="@{/img/css/greeting.css}" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body th:style="'background: url(/img/background.jpg) no-repeat center center fixed;'">
 <p th:text="'Hello, ' + ${name} + '!'"></p>
+<div class="bg-slate-800/75  text-white p-6 rounded-xl">
+<h1 class="text-yellow-400 font-black text-6xl">Hogwarts Houses</h1>
+    <h2 class="text-4xl">School of Witchcraft and Wizardry</h2>
+</div>
+<div class="grid grid-cols-3 gap-4">
+
+
+    <div th:each="room : ${rooms}"
+         class="bg-slate-800 text-white p-6 rounded-xl">
+
+        <h2 class="text-xl font-bold text-amber-400">
+        </h2>
+
+
+        <p th:text="${room.capacity}"></p>
+
+
+
+    </div>
+    <h1 class="text-slate-800">my name</h1>
+    <p th:if="${#lists.isEmpty(rooms)}">
+        No rooms available yet.
+    </p>
+    <p>my</p>
+
+</div>
 </body>
 </html>

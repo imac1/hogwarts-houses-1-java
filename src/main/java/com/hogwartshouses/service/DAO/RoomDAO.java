@@ -1,5 +1,9 @@
 package com.hogwartshouses.service.DAO;
 
-public interface RoomDAO {
+import com.hogwartshouses.model.Room;
 
+import java.util.List;
+
+public interface RoomDAO {
+ List<Room> getAllRooms();
 }

@@ -65,8 +65,8 @@ None
 
 ## Background materials
 
- - [About Spring](project/curriculum/materials/competencies/java-spring-basics/about-spring.md.html)
- - [Spring Configuration](project/curriculum/materials/competencies/java-spring-basics/spring-configuration.md.html)
- - [Spring IOC](project/curriculum/materials/competencies/java-spring-basics/spring-ioc.md.html)
- - [Spring RestFul API](project/curriculum/materials/competencies/java-spring-basics/spring-restful-api.md.html)
+ - [About Spring](https://docs.spring.io/spring-framework/docs/current/javadoc-api/index.html)
+ - [Spring Configuration](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/context/annotation/Configuration.html)
+ - [Spring IOC](https://www.geeksforgeeks.org/advance-java/spring-ioc-container/)
+ - [Spring RestFul API](https://www.jetbrains.com/help/idea/spring-boot-tutorial-rest-endpoints.html#create-model-class)
 
