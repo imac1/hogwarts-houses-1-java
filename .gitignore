@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+.idea_backup/
+*.iml
+*.iws
+*.ipr
+
+# Maven
+target/
+
+# Java
+*.class
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables
+.env
