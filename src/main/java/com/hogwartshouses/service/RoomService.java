@@ -13,8 +13,11 @@ public class RoomService {
     @Autowired
     private RoomDAO roomDAO;
 
-    public List<Room>getAllRooms(){
+    public List<Room> getAllRooms(){
         return roomDAO.getAllRooms();
     }
 
+    public Room createRoom() {
+        return roomDAO.createRoom();
+    }
 }
