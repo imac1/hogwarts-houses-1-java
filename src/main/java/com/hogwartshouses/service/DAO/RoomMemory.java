@@ -27,4 +27,9 @@ public class RoomMemory implements RoomDAO {
     public List<Room> getAllRooms() {
         return new ArrayList<>(rooms);
     }
+
+    @Override
+    public Room addRoom(Room room) {
+        return null;
+    }
 }
