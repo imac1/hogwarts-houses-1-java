@@ -1,0 +1,619 @@
+# GitHub backlog import report
+
+Verified: yes
+
+## Issues
+
+- E01: https://github.com/imac1/hogwarts-houses-1-java/issues/1
+- E02: https://github.com/imac1/hogwarts-houses-1-java/issues/2
+- E03: https://github.com/imac1/hogwarts-houses-1-java/issues/3
+- E04: https://github.com/imac1/hogwarts-houses-1-java/issues/4
+- E05: https://github.com/imac1/hogwarts-houses-1-java/issues/5
+- E06: https://github.com/imac1/hogwarts-houses-1-java/issues/6
+- E07: https://github.com/imac1/hogwarts-houses-1-java/issues/7
+- S01: https://github.com/imac1/hogwarts-houses-1-java/issues/8
+- S01.1: https://github.com/imac1/hogwarts-houses-1-java/issues/9
+- S01.2: https://github.com/imac1/hogwarts-houses-1-java/issues/10
+- S02: https://github.com/imac1/hogwarts-houses-1-java/issues/11
+- S02.1: https://github.com/imac1/hogwarts-houses-1-java/issues/12
+- S02.2: https://github.com/imac1/hogwarts-houses-1-java/issues/13
+- S03: https://github.com/imac1/hogwarts-houses-1-java/issues/14
+- S03.1: https://github.com/imac1/hogwarts-houses-1-java/issues/15
+- S03.2: https://github.com/imac1/hogwarts-houses-1-java/issues/16
+- S04: https://github.com/imac1/hogwarts-houses-1-java/issues/17
+- S04.1: https://github.com/imac1/hogwarts-houses-1-java/issues/18
+- S04.2: https://github.com/imac1/hogwarts-houses-1-java/issues/19
+- S05: https://github.com/imac1/hogwarts-houses-1-java/issues/20
+- S05.1: https://github.com/imac1/hogwarts-houses-1-java/issues/21
+- S05.2: https://github.com/imac1/hogwarts-houses-1-java/issues/22
+- S06: https://github.com/imac1/hogwarts-houses-1-java/issues/23
+- S06.1: https://github.com/imac1/hogwarts-houses-1-java/issues/24
+- S06.2: https://github.com/imac1/hogwarts-houses-1-java/issues/25
+- S07: https://github.com/imac1/hogwarts-houses-1-java/issues/26
+- S07.1: https://github.com/imac1/hogwarts-houses-1-java/issues/27
+- S07.2: https://github.com/imac1/hogwarts-houses-1-java/issues/28
+- S08: https://github.com/imac1/hogwarts-houses-1-java/issues/29
+- S08.1: https://github.com/imac1/hogwarts-houses-1-java/issues/30
+- S08.2: https://github.com/imac1/hogwarts-houses-1-java/issues/31
+- S09: https://github.com/imac1/hogwarts-houses-1-java/issues/32
+- S09.1: https://github.com/imac1/hogwarts-houses-1-java/issues/33
+- S09.2: https://github.com/imac1/hogwarts-houses-1-java/issues/34
+- S10: https://github.com/imac1/hogwarts-houses-1-java/issues/35
+- S10.1: https://github.com/imac1/hogwarts-houses-1-java/issues/36
+- S10.2: https://github.com/imac1/hogwarts-houses-1-java/issues/37
+- S11: https://github.com/imac1/hogwarts-houses-1-java/issues/38
+- S11.1: https://github.com/imac1/hogwarts-houses-1-java/issues/39
+- S11.2: https://github.com/imac1/hogwarts-houses-1-java/issues/40
+- S12: https://github.com/imac1/hogwarts-houses-1-java/issues/49
+- S13: https://github.com/imac1/hogwarts-houses-1-java/issues/50
+- S13.1: https://github.com/imac1/hogwarts-houses-1-java/issues/51
+- S13.2: https://github.com/imac1/hogwarts-houses-1-java/issues/52
+- S14: https://github.com/imac1/hogwarts-houses-1-java/issues/56
+- S14.1: https://github.com/imac1/hogwarts-houses-1-java/issues/57
+- S14.2: https://github.com/imac1/hogwarts-houses-1-java/issues/58
+- T01: https://github.com/imac1/hogwarts-houses-1-java/issues/41
+- T02: https://github.com/imac1/hogwarts-houses-1-java/issues/42
+- T02.1: https://github.com/imac1/hogwarts-houses-1-java/issues/43
+- T02.2: https://github.com/imac1/hogwarts-houses-1-java/issues/44
+- T03: https://github.com/imac1/hogwarts-houses-1-java/issues/45
+- T03.1: https://github.com/imac1/hogwarts-houses-1-java/issues/46
+- T03.2: https://github.com/imac1/hogwarts-houses-1-java/issues/47
+- T04: https://github.com/imac1/hogwarts-houses-1-java/issues/48
+- T05: https://github.com/imac1/hogwarts-houses-1-java/issues/53
+- T05.1: https://github.com/imac1/hogwarts-houses-1-java/issues/54
+- T05.2: https://github.com/imac1/hogwarts-houses-1-java/issues/55
+- T06: https://github.com/imac1/hogwarts-houses-1-java/issues/59
+- T07: https://github.com/imac1/hogwarts-houses-1-java/issues/60
+- T08: https://github.com/imac1/hogwarts-houses-1-java/issues/61
+- T08.1: https://github.com/imac1/hogwarts-houses-1-java/issues/62
+- T08.2: https://github.com/imac1/hogwarts-houses-1-java/issues/63
+- T09: https://github.com/imac1/hogwarts-houses-1-java/issues/64
+
+## Completed operations
+
+- create issue E01
+- create issue E02
+- create issue E03
+- create issue E04
+- create issue E05
+- create issue E06
+- create issue E07
+- create issue S01
+- create issue S01.1
+- create issue S01.2
+- create issue S02
+- create issue S02.1
+- create issue S02.2
+- create issue S03
+- create issue S03.1
+- create issue S03.2
+- create issue S04
+- create issue S04.1
+- create issue S04.2
+- create issue S05
+- create issue S05.1
+- create issue S05.2
+- create issue S06
+- create issue S06.1
+- create issue S06.2
+- create issue S07
+- create issue S07.1
+- create issue S07.2
+- create issue S08
+- create issue S08.1
+- create issue S08.2
+- create issue S09
+- create issue S09.1
+- create issue S09.2
+- create issue S10
+- create issue S10.1
+- create issue S10.2
+- create issue S11
+- create issue S11.1
+- create issue S11.2
+- create issue T01
+- create issue T02
+- create issue T02.1
+- create issue T02.2
+- create issue T03
+- create issue T03.1
+- create issue T03.2
+- create issue T04
+- create issue S12
+- create issue S13
+- create issue S13.1
+- create issue S13.2
+- create issue T05
+- create issue T05.1
+- create issue T05.2
+- create issue S14
+- create issue S14.1
+- create issue S14.2
+- create issue T06
+- create issue T07
+- create issue T08
+- create issue T08.1
+- create issue T08.2
+- create issue T09
+- add project item E01
+- set Status E01
+- set Priority E01
+- add project item E02
+- set Status E02
+- set Priority E02
+- add project item E03
+- set Status E03
+- set Priority E03
+- add project item E04
+- set Status E04
+- set Priority E04
+- add project item E05
+- set Status E05
+- set Priority E05
+- add project item E06
+- set Status E06
+- set Priority E06
+- add project item E07
+- set Status E07
+- set Priority E07
+- add project item S01
+- set Status S01
+- set Priority S01
+- set Story Points S01
+- set Sprint S01
+- link parent E01 S01
+- add project item S01.1
+- set Status S01.1
+- set Priority S01.1
+- set Sprint S01.1
+- link parent S01 S01.1
+- add project item S01.2
+- set Status S01.2
+- set Priority S01.2
+- set Sprint S01.2
+- link parent S01 S01.2
+- add project item S02
+- set Status S02
+- set Priority S02
+- set Story Points S02
+- set Sprint S02
+- link parent E01 S02
+- link dependency S01 S02
+- add project item S02.1
+- set Status S02.1
+- set Priority S02.1
+- set Sprint S02.1
+- link parent S02 S02.1
+- add project item S02.2
+- set Status S02.2
+- set Priority S02.2
+- set Sprint S02.2
+- link parent S02 S02.2
+- add project item S03
+- set Status S03
+- set Priority S03
+- set Story Points S03
+- set Sprint S03
+- link parent E01 S03
+- link dependency S01 S03
+- add project item S03.1
+- set Status S03.1
+- set Priority S03.1
+- set Sprint S03.1
+- link parent S03 S03.1
+- add project item S03.2
+- set Status S03.2
+- set Priority S03.2
+- set Sprint S03.2
+- link parent S03 S03.2
+- add project item S04
+- set Status S04
+- set Priority S04
+- set Story Points S04
+- set Sprint S04
+- link parent E01 S04
+- link dependency S03 S04
+- add project item S04.1
+- set Status S04.1
+- set Priority S04.1
+- set Sprint S04.1
+- link parent S04 S04.1
+- add project item S04.2
+- set Status S04.2
+- set Priority S04.2
+- set Sprint S04.2
+- link parent S04 S04.2
+- add project item S05
+- set Status S05
+- set Priority S05
+- set Story Points S05
+- set Sprint S05
+- link parent E01 S05
+- link dependency S03 S05
+- add project item S05.1
+- set Status S05.1
+- set Priority S05.1
+- set Sprint S05.1
+- link parent S05 S05.1
+- add project item S05.2
+- set Status S05.2
+- set Priority S05.2
+- set Sprint S05.2
+- link parent S05 S05.2
+- add project item S06
+- set Status S06
+- set Priority S06
+- set Story Points S06
+- set Sprint S06
+- link parent E02 S06
+- add project item S06.1
+- set Status S06.1
+- set Priority S06.1
+- set Sprint S06.1
+- link parent S06 S06.1
+- add project item S06.2
+- set Status S06.2
+- set Priority S06.2
+- set Sprint S06.2
+- link parent S06 S06.2
+- add project item S07
+- set Status S07
+- set Priority S07
+- set Story Points S07
+- set Sprint S07
+- link parent E02 S07
+- link dependency S02 S07
+- link dependency S06 S07
+- add project item S07.1
+- set Status S07.1
+- set Priority S07.1
+- set Sprint S07.1
+- link parent S07 S07.1
+- add project item S07.2
+- set Status S07.2
+- set Priority S07.2
+- set Sprint S07.2
+- link parent S07 S07.2
+- add project item S08
+- set Status S08
+- set Priority S08
+- set Story Points S08
+- set Sprint S08
+- link parent E03 S08
+- link dependency S07 S08
+- add project item S08.1
+- set Status S08.1
+- set Priority S08.1
+- set Sprint S08.1
+- link parent S08 S08.1
+- add project item S08.2
+- set Status S08.2
+- set Priority S08.2
+- set Sprint S08.2
+- link parent S08 S08.2
+- add project item S09
+- set Status S09
+- set Priority S09
+- set Story Points S09
+- set Sprint S09
+- link parent E03 S09
+- link dependency S07 S09
+- add project item S09.1
+- set Status S09.1
+- set Priority S09.1
+- set Sprint S09.1
+- link parent S09 S09.1
+- add project item S09.2
+- set Status S09.2
+- set Priority S09.2
+- set Sprint S09.2
+- link parent S09 S09.2
+- add project item S10
+- set Status S10
+- set Priority S10
+- set Story Points S10
+- set Sprint S10
+- link parent E04 S10
+- link dependency S01 S10
+- add project item S10.1
+- set Status S10.1
+- set Priority S10.1
+- set Sprint S10.1
+- link parent S10 S10.1
+- add project item S10.2
+- set Status S10.2
+- set Priority S10.2
+- set Sprint S10.2
+- link parent S10 S10.2
+- add project item S11
+- set Status S11
+- set Priority S11
+- set Story Points S11
+- set Sprint S11
+- link parent E04 S11
+- link dependency S10 S11
+- add project item S11.1
+- set Status S11.1
+- set Priority S11.1
+- set Sprint S11.1
+- link parent S11 S11.1
+- add project item S11.2
+- set Status S11.2
+- set Priority S11.2
+- set Sprint S11.2
+- link parent S11 S11.2
+- add project item T01
+- set Status T01
+- set Priority T01
+- set Story Points T01
+- set Sprint T01
+- link parent E01 T01
+- add project item T02
+- set Status T02
+- set Priority T02
+- set Story Points T02
+- set Sprint T02
+- link parent E05 T02
+- link dependency S02 T02
+- link dependency S03 T02
+- link dependency S04 T02
+- link dependency S05 T02
+- add project item T02.1
+- set Status T02.1
+- set Priority T02.1
+- set Sprint T02.1
+- link parent T02 T02.1
+- add project item T02.2
+- set Status T02.2
+- set Priority T02.2
+- set Sprint T02.2
+- link parent T02 T02.2
+- add project item T03
+- set Status T03
+- set Priority T03
+- set Story Points T03
+- set Sprint T03
+- link parent E05 T03
+- link dependency S08 T03
+- link dependency S09 T03
+- link dependency S11 T03
+- link dependency T01 T03
+- link dependency T02 T03
+- add project item T03.1
+- set Status T03.1
+- set Priority T03.1
+- set Sprint T03.1
+- link parent T03 T03.1
+- add project item T03.2
+- set Status T03.2
+- set Priority T03.2
+- set Sprint T03.2
+- link parent T03 T03.2
+- add project item T04
+- set Status T04
+- set Priority T04
+- set Story Points T04
+- set Sprint T04
+- link parent E05 T04
+- link dependency T02 T04
+- add project item S12
+- set Status S12
+- set Priority S12
+- set Story Points S12
+- set Sprint S12
+- link parent E04 S12
+- link dependency S08 S12
+- link dependency S09 S12
+- link dependency S11 S12
+- add project item S13
+- set Status S13
+- set Priority S13
+- set Story Points S13
+- set Sprint S13
+- link parent E02 S13
+- link dependency S06 S13
+- link dependency S07 S13
+- link dependency T02 S13
+- add project item S13.1
+- set Status S13.1
+- set Priority S13.1
+- set Sprint S13.1
+- link parent S13 S13.1
+- add project item S13.2
+- set Status S13.2
+- set Priority S13.2
+- set Sprint S13.2
+- link parent S13 S13.2
+- add project item T05
+- set Status T05
+- set Priority T05
+- set Story Points T05
+- set Sprint T05
+- link parent E06 T05
+- link dependency S07 T05
+- link dependency T02 T05
+- add project item T05.1
+- set Status T05.1
+- set Priority T05.1
+- set Sprint T05.1
+- link parent T05 T05.1
+- add project item T05.2
+- set Status T05.2
+- set Priority T05.2
+- set Sprint T05.2
+- link parent T05 T05.2
+- add project item S14
+- set Status S14
+- set Priority S14
+- set Story Points S14
+- set Sprint S14
+- link parent E06 S14
+- link dependency S13 S14
+- link dependency T05 S14
+- add project item S14.1
+- set Status S14.1
+- set Priority S14.1
+- set Sprint S14.1
+- link parent S14 S14.1
+- add project item S14.2
+- set Status S14.2
+- set Priority S14.2
+- set Sprint S14.2
+- link parent S14 S14.2
+- add project item T06
+- set Status T06
+- set Priority T06
+- set Story Points T06
+- set Sprint T06
+- link parent E06 T06
+- link dependency S13 T06
+- link dependency T05 T06
+- add project item T07
+- set Status T07
+- set Priority T07
+- set Story Points T07
+- set Sprint T07
+- link parent E07 T07
+- link dependency T01 T07
+- link dependency T03 T07
+- add project item T08
+- set Status T08
+- set Priority T08
+- set Story Points T08
+- set Sprint T08
+- link parent E07 T08
+- link dependency T01 T08
+- link dependency T05 T08
+- add project item T08.1
+- set Status T08.1
+- set Priority T08.1
+- set Sprint T08.1
+- link parent T08 T08.1
+- add project item T08.2
+- set Status T08.2
+- set Priority T08.2
+- set Sprint T08.2
+- link parent T08 T08.2
+- add project item T09
+- set Status T09
+- set Priority T09
+- set Story Points T09
+- set Sprint T09
+- link parent E07 T09
+- link dependency S14 T09
+- link dependency T04 T09
+- link dependency T06 T09
+- link dependency T07 T09
+- link dependency T08 T09
+
+## Planned relationships
+
+- Parent E01 → child S01
+- Parent S01 → child S01.1
+- Parent S01 → child S01.2
+- Parent E01 → child S02
+- Parent S02 → child S02.1
+- Parent S02 → child S02.2
+- Parent E01 → child S03
+- Parent S03 → child S03.1
+- Parent S03 → child S03.2
+- Parent E01 → child S04
+- Parent S04 → child S04.1
+- Parent S04 → child S04.2
+- Parent E01 → child S05
+- Parent S05 → child S05.1
+- Parent S05 → child S05.2
+- Parent E02 → child S06
+- Parent S06 → child S06.1
+- Parent S06 → child S06.2
+- Parent E02 → child S07
+- Parent S07 → child S07.1
+- Parent S07 → child S07.2
+- Parent E03 → child S08
+- Parent S08 → child S08.1
+- Parent S08 → child S08.2
+- Parent E03 → child S09
+- Parent S09 → child S09.1
+- Parent S09 → child S09.2
+- Parent E04 → child S10
+- Parent S10 → child S10.1
+- Parent S10 → child S10.2
+- Parent E04 → child S11
+- Parent S11 → child S11.1
+- Parent S11 → child S11.2
+- Parent E01 → child T01
+- Parent E05 → child T02
+- Parent T02 → child T02.1
+- Parent T02 → child T02.2
+- Parent E05 → child T03
+- Parent T03 → child T03.1
+- Parent T03 → child T03.2
+- Parent E05 → child T04
+- Parent E04 → child S12
+- Parent E02 → child S13
+- Parent S13 → child S13.1
+- Parent S13 → child S13.2
+- Parent E06 → child T05
+- Parent T05 → child T05.1
+- Parent T05 → child T05.2
+- Parent E06 → child S14
+- Parent S14 → child S14.1
+- Parent S14 → child S14.2
+- Parent E06 → child T06
+- Parent E07 → child T07
+- Parent E07 → child T08
+- Parent T08 → child T08.1
+- Parent T08 → child T08.2
+- Parent E07 → child T09
+- S01 blocks S02
+- S01 blocks S03
+- S01 blocks S10
+- S02 blocks S07
+- S02 blocks T02
+- S03 blocks S04
+- S03 blocks S05
+- S03 blocks T02
+- S04 blocks T02
+- S05 blocks T02
+- S06 blocks S07
+- S06 blocks S13
+- S07 blocks S08
+- S07 blocks S09
+- S07 blocks S13
+- S07 blocks T05
+- S08 blocks S12
+- S08 blocks T03
+- S09 blocks S12
+- S09 blocks T03
+- S10 blocks S11
+- S11 blocks S12
+- S11 blocks T03
+- S13 blocks S14
+- S13 blocks T06
+- S14 blocks T09
+- T01 blocks T03
+- T01 blocks T07
+- T01 blocks T08
+- T02 blocks S13
+- T02 blocks T03
+- T02 blocks T04
+- T02 blocks T05
+- T03 blocks T07
+- T04 blocks T09
+- T05 blocks S14
+- T05 blocks T06
+- T05 blocks T08
+- T06 blocks T09
+- T07 blocks T09
+- T08 blocks T09
+
+## Skipped existing issues
+
+
+## Errors and outstanding work
+
+
+## Previous failures
+
+- RuntimeError: GitHub API request failed; outcome may be unknown: gh: Only custom fields can be updated. Fields derived from issues or pull requests must be updated through their respective APIs.
+- Project views and workflow changes require separate review and may require manual configuration.

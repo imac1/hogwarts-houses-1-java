@@ -1,0 +1,796 @@
+"Work item ID","Work type","Parent","Summary","Description","Priority","Story Points","Labels","Labels","Labels"
+"1","Epic","","Room management","Backlog ID: E01
+Scope: Original
+CRUD pentru camere în memoria aplicației.
+
+Acceptance criteria:
+See child issues.
+
+Dependencies (backlog IDs): None
+Planned sprint: N/A
+Source: CRUD pentru camere în memoria aplicației.
+Evidence: Scope container; complete after children accepted.
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","original","epic","hh-e01"
+"2","Epic","","Student management & allocation","Backlog ID: E02
+Scope: Original
+Evidență studenți și repartizare în camere.
+
+Acceptance criteria:
+See child issues.
+
+Dependencies (backlog IDs): None
+Planned sprint: N/A
+Source: Evidență studenți și repartizare în camere.
+Evidence: Scope container; complete after children accepted.
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","original","epic","hh-e02"
+"3","Epic","","Availability & pet compatibility","Backlog ID: E03
+Scope: Original
+Identificarea camerelor goale și sigure pentru șobolani.
+
+Acceptance criteria:
+See child issues.
+
+Dependencies (backlog IDs): None
+Planned sprint: N/A
+Source: Identificarea camerelor goale și sigure pentru șobolani.
+Evidence: Scope container; complete after children accepted.
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","original","epic","hh-e03"
+"4","Epic","","Web interface","Backlog ID: E04
+Scope: Original
+Listare camere și stilizare Thymeleaf/CSS.
+
+Acceptance criteria:
+See child issues.
+
+Dependencies (backlog IDs): None
+Planned sprint: N/A
+Source: Listare camere și stilizare Thymeleaf/CSS.
+Evidence: Scope container; complete after children accepted.
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","original","epic","hh-e04"
+"5","Epic","","API robustness & quality","Backlog ID: E05
+Scope: Proposed
+Contracte HTTP, validare, testare și documentație.
+
+Acceptance criteria:
+See child issues.
+
+Dependencies (backlog IDs): None
+Planned sprint: N/A
+Source: Contracte HTTP, validare, testare și documentație.
+Evidence: Scope container; complete after children accepted.
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","proposed","epic","hh-e05"
+"6","Epic","","Persistence & security","Backlog ID: E06
+Scope: Proposed
+Persistență, autentificare și protecția operațiilor.
+
+Acceptance criteria:
+See child issues.
+
+Dependencies (backlog IDs): None
+Planned sprint: N/A
+Source: Persistență, autentificare și protecția operațiilor.
+Evidence: Scope container; complete after children accepted.
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","proposed","epic","hh-e06"
+"7","Epic","","Delivery & portfolio","Backlog ID: E07
+Scope: Proposed
+Automatizare, deployment local și documentație de portofoliu.
+
+Acceptance criteria:
+See child issues.
+
+Dependencies (backlog IDs): None
+Planned sprint: N/A
+Source: Automatizare, deployment local și documentație de portofoliu.
+Evidence: Scope container; complete after children accepted.
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","proposed","epic","hh-e07"
+"8","Story","1","List rooms","Backlog ID: S01
+Scope: Original
+As an administrator, I want to list all rooms so that I can inspect accommodation inventory.
+
+Acceptance criteria:
+AC1: Given/when Seeded RoomMemory has ROOM_1 through ROOM_4; GET /rooms. Then HTTP 200; JSON array contains all four room IDs exactly once.
+AC2: Given/when No rooms in memory; GET /rooms. Then HTTP 200; empty JSON array.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: README task 1; GET /rooms reported working (4 rooms) in chat; needs verification
+Evidence: Reported working; verify against current code
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","2","original","sprint-1","hh-s01"
+"9","Sub-task","8","Implement/verify RoomDAO list and RoomMemory seed","Backlog ID: S01.1
+Scope: Original
+Implementation work for S01. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S01 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-1","hh-s01-1"
+"10","Sub-task","8","Verify RoomService and GET /rooms controller mapping","Backlog ID: S01.2
+Scope: Original
+Implementation work for S01. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S01 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-1","hh-s01-2"
+"11","Story","1","Create an empty room","Backlog ID: S02
+Scope: Original
+As an administrator, I want to create an empty room so that students can be accommodated.
+
+Acceptance criteria:
+AC1: Given/when POST /rooms with a valid new room ID; then GET /rooms. Then New room is stored exactly once and has no residents.
+AC2: Given/when Create a second room with a distinct ID. Then Both rooms can be retrieved from the inventory.
+
+Dependencies (backlog IDs): S01
+Planned sprint: Sprint 1
+Source: README task 2; POST /rooms
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","3","original","sprint-1","hh-s02"
+"12","Sub-task","11","Implement RoomDAO/RoomMemory create operation","Backlog ID: S02.1
+Scope: Original
+Implementation work for S02. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S02 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-1","hh-s02-1"
+"13","Sub-task","11","Expose POST /rooms and wire RoomService","Backlog ID: S02.2
+Scope: Original
+Implementation work for S02. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S02 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-1","hh-s02-2"
+"14","Story","1","Find a room by ID","Backlog ID: S03
+Scope: Original
+As an administrator, I want to retrieve a room by ID to locate a specific room.
+
+Acceptance criteria:
+AC1: Given/when GET /rooms/ROOM_1 when ROOM_1 exists. Then HTTP success and the response identifies ROOM_1, not a different room.
+AC2: Given/when Retrieve a newly created room by its ID. Then Response matches the stored room.
+
+Dependencies (backlog IDs): S01
+Planned sprint: Sprint 1
+Source: README task 3; GET /rooms/{roomId}
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","2","original","sprint-1","hh-s03"
+"15","Sub-task","14","Implement DAO lookup and RoomService delegation","Backlog ID: S03.1
+Scope: Original
+Implementation work for S03. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S03 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-1","hh-s03-1"
+"16","Sub-task","14","Expose GET /rooms/{roomId}","Backlog ID: S03.2
+Scope: Original
+Implementation work for S03. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S03 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-1","hh-s03-2"
+"17","Story","1","Delete a room","Backlog ID: S04
+Scope: Original
+As an administrator, I want to delete an unwanted room so that the inventory is accurate.
+
+Acceptance criteria:
+AC1: Given/when DELETE /rooms/ROOM_2 when it exists and is empty; GET /rooms. Then ROOM_2 is removed; other rooms remain.
+AC2: Given/when Delete one room among four. Then Inventory count decreases by one.
+
+Dependencies (backlog IDs): S03
+Planned sprint: Sprint 2
+Source: README task 4; DELETE /rooms/{roomID}
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","3","original","sprint-2","hh-s04"
+"18","Sub-task","17","Implement DAO delete by ID","Backlog ID: S04.1
+Scope: Original
+Implementation work for S04. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S04 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 2
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-2","hh-s04-1"
+"19","Sub-task","17","Expose DELETE /rooms/{roomId} and verify result","Backlog ID: S04.2
+Scope: Original
+Implementation work for S04. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S04 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 2
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-2","hh-s04-2"
+"20","Story","1","Update a room","Backlog ID: S05
+Scope: Original
+As an administrator, I want to update a room so that its stored details reflect renovations.
+
+Acceptance criteria:
+AC1: Given/when PUT /rooms/ROOM_1 with valid agreed mutable room data. Then Subsequent GET returns the updated data for ROOM_1.
+AC2: Given/when Update ROOM_1 while ROOM_2 exists. Then ROOM_2 remains unchanged; no duplicate room is created.
+
+Dependencies (backlog IDs): S03
+Planned sprint: Sprint 2
+Source: README task 5; PUT /rooms/{roomId}; editable attributes not specified
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","3","original","sprint-2","hh-s05"
+"21","Sub-task","20","Agree mutable room fields and identity semantics before coding","Backlog ID: S05.1
+Scope: Original
+Implementation work for S05. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S05 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 2
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-2","hh-s05-1"
+"22","Sub-task","20","Implement DAO/service update and PUT endpoint","Backlog ID: S05.2
+Scope: Original
+Implementation work for S05. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S05 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 2
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-2","hh-s05-2"
+"23","Story","2","Store two student entities","Backlog ID: S06
+Scope: Original
+As an administrator, I want to register incoming students so that their arrival is recorded.
+
+Acceptance criteria:
+AC1: Given/when Initialize student storage and inspect all stored students. Then Hermione Granger and Draco Malfoy are present as separate entities.
+AC2: Given/when Retrieve each student from storage. Then Each record retains its distinct identity.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 2
+Source: README task 6; Hermione Granger and Draco Malfoy stored in memory
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","3","original","sprint-2","hh-s06"
+"24","Sub-task","23","Implement Student model using appropriate HouseType/PetType fields","Backlog ID: S06.1
+Scope: Original
+Implementation work for S06. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S06 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 2
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-2","hh-s06-1"
+"25","Sub-task","23","Implement in-memory student storage and seed both entities","Backlog ID: S06.2
+Scope: Original
+Implementation work for S06. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S06 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 2
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-2","hh-s06-2"
+"26","Story","2","Allocate students to separate rooms","Backlog ID: S07
+Scope: Original
+As an administrator, I want to assign incoming students to distinct rooms so that both have accommodation.
+
+Acceptance criteria:
+AC1: Given/when Seed at least two unoccupied rooms; allocate Hermione and Draco. Then Both are assigned and their assigned room IDs differ.
+AC2: Given/when Inspect assigned rooms after allocation. Then Each room reflects the correct resident; other rooms are unchanged.
+
+Dependencies (backlog IDs): S02; S06
+Planned sprint: Sprint 3
+Source: README task 7
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","5","original","sprint-3","hh-s07"
+"27","Sub-task","26","Model room-resident relationship and assignment service","Backlog ID: S07.1
+Scope: Original
+Implementation work for S07. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S07 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 3
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-3","hh-s07-1"
+"28","Sub-task","26","Seed two empty rooms and implement separate allocations","Backlog ID: S07.2
+Scope: Original
+Implementation work for S07. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S07 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 3
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Highest","","original","sprint-3","hh-s07-2"
+"29","Story","3","Find available rooms","Backlog ID: S08
+Scope: Original
+As an administrator, I want to find empty rooms so that I can accommodate a late-arriving student.
+
+Acceptance criteria:
+AC1: Given/when Inventory has two empty rooms and one occupied room; GET /rooms/available. Then Only the two empty room IDs appear.
+AC2: Given/when All rooms have residents; GET /rooms/available. Then HTTP 200 and empty array.
+
+Dependencies (backlog IDs): S07
+Planned sprint: Sprint 3
+Source: README task 9; GET /rooms/available; assumption: available = no residents
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","3","original","sprint-3","hh-s08"
+"30","Sub-task","29","Implement empty-room predicate in service","Backlog ID: S08.1
+Scope: Original
+Implementation work for S08. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S08 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 3
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-3","hh-s08-1"
+"31","Sub-task","29","Expose GET /rooms/available without conflicting with ID lookup","Backlog ID: S08.2
+Scope: Original
+Implementation work for S08. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S08 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 3
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-3","hh-s08-2"
+"32","Story","3","Find rooms safe for rat owners","Backlog ID: S09
+Scope: Original
+As a rat owner, I want to find rooms without cats or owls so that my pet is safe.
+
+Acceptance criteria:
+AC1: Given/when Rooms contain respectively CAT, OWL, RAT, NONE, and no residents; GET /rooms/rat-owners. Then Rat, NONE and empty rooms included; CAT and OWL rooms excluded.
+AC2: Given/when One room has multiple residents, including one CAT and one NONE. Then Mixed room excluded; a single prohibited pet is sufficient.
+AC3: Given/when Every room contains CAT or OWL. Then HTTP 200 and empty array.
+
+Dependencies (backlog IDs): S07
+Planned sprint: Sprint 3
+Source: README task 10; GET /rooms/rat-owners; PetType enum CAT/RAT/OWL/NONE
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","5","original","sprint-3","hh-s09"
+"33","Sub-task","32","Implement resident pet compatibility predicate","Backlog ID: S09.1
+Scope: Original
+Implementation work for S09. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S09 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 3
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-3","hh-s09-1"
+"34","Sub-task","32","Expose GET /rooms/rat-owners and test mixed residents","Backlog ID: S09.2
+Scope: Original
+Implementation work for S09. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S09 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 3
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-3","hh-s09-2"
+"35","Story","4","Display room list in HTML","Backlog ID: S10
+Scope: Original
+As an administrator, I want a room listing page so that I can view rooms without reading JSON.
+
+Acceptance criteria:
+AC1: Given/when Open GET /greeting with seeded room list. Then HTML renders a readable entry for every room; no template error.
+AC2: Given/when Open page with zero rooms. Then Page renders without error and shows no room cards.
+
+Dependencies (backlog IDs): S01
+Planned sprint: Sprint 1
+Source: README task 1 HTML template; /greeting and room display reported working in chat
+Evidence: Reported working; verify against current code
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","3","original","sprint-1","hh-s10"
+"36","Sub-task","35","Populate Thymeleaf Model with room list via GreetingController","Backlog ID: S10.1
+Scope: Original
+Implementation work for S10. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S10 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-1","hh-s10-1"
+"37","Sub-task","35","Render room collection using th:each","Backlog ID: S10.2
+Scope: Original
+Implementation work for S10. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S10 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 1
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","original","sprint-1","hh-s10-2"
+"38","Story","4","Style the room listing website","Backlog ID: S11
+Scope: Original
+As an administrator, I want a visually organized room view so that room information is easy to read.
+
+Acceptance criteria:
+AC1: Given/when Load /greeting and inspect page resources. Then Custom stylesheet loads successfully and visible styling is applied.
+AC2: Given/when View room cards with several entries. Then Text and room identifiers remain legible.
+
+Dependencies (backlog IDs): S10
+Planned sprint: Sprint 4
+Source: README task 8; CSS and Tailwind reported working in chat
+Evidence: Reported working; verify against current code
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","2","original","sprint-4","hh-s11"
+"39","Sub-task","38","Verify static CSS path under resources/static","Backlog ID: S11.1
+Scope: Original
+Implementation work for S11. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S11 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 4
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","original","sprint-4","hh-s11-1"
+"40","Sub-task","38","Refine Tailwind layout and visual spacing","Backlog ID: S11.2
+Scope: Original
+Implementation work for S11. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S11 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 4
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","original","sprint-4","hh-s11-2"
+"41","Task","1","Stabilize build and application startup","Backlog ID: T01
+Scope: Proposed
+Pin compatible Java/Spring Boot/Lombok versions and document local execution.
+
+Acceptance criteria:
+AC1: Given/when Run documented clean build on a fresh checkout. Then Build succeeds without compiler or dependency errors.
+AC2: Given/when Start app and request GET /rooms. Then Application starts; endpoint responds.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 4
+Source: Proposed engineering baseline; prior Lombok/JDK issue in chat
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","3","proposed","sprint-4","hh-t01"
+"42","Task","5","Define API contracts and validation","Backlog ID: T02
+Scope: Proposed
+Define DTOs and HTTP validation for room create/update/delete/read. Proposed statuses: 201 create, 204 delete, 400 invalid, 404 missing, 409 duplicate/occupied deletion; PUT 200.
+
+Acceptance criteria:
+AC1: Given/when POST /rooms with a valid unique ID; repeat with same ID. Then First returns 201; duplicate returns 409.
+AC2: Given/when POST invalid payload; GET/PUT missing room. Then Invalid payload returns 400; missing room returns 404.
+AC3: Given/when DELETE occupied room; then delete empty room. Then Occupied deletion returns 409 with no state change; empty deletion returns 204.
+AC4: Given/when PUT existing room with valid mutable fields. Then 200; room ID preserved and updated fields match payload.
+
+Dependencies (backlog IDs): S02; S03; S04; S05
+Planned sprint: Sprint 4
+Source: Proposed; original README does not define HTTP failures
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","5","proposed","sprint-4","hh-t02"
+"43","Sub-task","42","Add request/response DTOs and bean validation","Backlog ID: T02.1
+Scope: Proposed
+Implementation work for T02. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T02 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 4
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-4","hh-t02-1"
+"44","Sub-task","42","Add exception mapping via ControllerAdvice","Backlog ID: T02.2
+Scope: Proposed
+Implementation work for T02. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T02 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 4
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-4","hh-t02-2"
+"45","Task","5","Implement automated unit & integration tests","Backlog ID: T03
+Scope: Proposed
+JUnit 5, Mockito where appropriate, MockMvc and test coverage for original flows and HTTP errors.
+
+Acceptance criteria:
+AC1: Given/when Run ./mvnw test (or mvn test if no wrapper). Then All tests pass; test output includes CRUD, allocation, availability and pet rules.
+AC2: Given/when Run MockMvc tests for invalid and missing resources. Then Expected 400/404/409 responses verified without starting a production server.
+
+Dependencies (backlog IDs): S08; S09; S11; T01; T02
+Planned sprint: Sprint 5
+Source: Proposed
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","5","proposed","sprint-5","hh-t03"
+"46","Sub-task","45","Create isolated service and DAO tests","Backlog ID: T03.1
+Scope: Proposed
+Implementation work for T03. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T03 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 5
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-5","hh-t03-1"
+"47","Sub-task","45","Add controller integration tests and regression fixtures","Backlog ID: T03.2
+Scope: Proposed
+Implementation work for T03. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T03 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 5
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-5","hh-t03-2"
+"48","Task","5","Publish OpenAPI specification","Backlog ID: T04
+Scope: Proposed
+Document room endpoints, payload schemas, HTTP status codes and examples.
+
+Acceptance criteria:
+AC1: Given/when Start application and open configured OpenAPI endpoint. Then Valid specification lists all seven room routes/method combinations (CRUD plus filters).
+AC2: Given/when Compare POST/PUT and error examples to actual API. Then Schemas and statuses match implemented behavior.
+
+Dependencies (backlog IDs): T02
+Planned sprint: Sprint 5
+Source: Proposed springdoc/OpenAPI
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","3","proposed","sprint-5","hh-t04"
+"49","Story","4","Provide responsive room filters","Backlog ID: S12
+Scope: Proposed
+As an administrator, I want availability and pet filters on the page so I can quickly select a suitable room.
+
+Acceptance criteria:
+AC1: Given/when Select available rooms filter on a mixed inventory. Then Presented room IDs match GET /rooms/available.
+AC2: Given/when Select rat-safe filter and view at 375 px width. Then Only compatible rooms shown; cards remain usable without horizontal clipping.
+
+Dependencies (backlog IDs): S08; S09; S11
+Planned sprint: Sprint 5
+Source: Proposed UI extension
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","3","proposed","sprint-5","hh-s12"
+"50","Story","2","Administer students via REST API","Backlog ID: S13
+Scope: Proposed
+As an administrator, I want to create and view student records and assign them through an API.
+
+Acceptance criteria:
+AC1: Given/when POST /students with valid unique data; then GET /students. Then Created student appears exactly once.
+AC2: Given/when PUT /students/{id}/room with an existing valid empty room ID. Then Student is assigned and room resident state is consistent.
+AC3: Given/when Assign to nonexistent room or invalid student. Then 404 and no state change.
+
+Dependencies (backlog IDs): S06; S07; T02
+Planned sprint: Sprint 6
+Source: Proposed; endpoints not in original brief
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","5","proposed","sprint-6","hh-s13"
+"51","Sub-task","50","Implement StudentController and DTO validation","Backlog ID: S13.1
+Scope: Proposed
+Implementation work for S13. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S13 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 6
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-6","hh-s13-1"
+"52","Sub-task","50","Add transactional allocation logic and tests","Backlog ID: S13.2
+Scope: Proposed
+Implementation work for S13. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S13 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 6
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-6","hh-s13-2"
+"53","Task","6","Persist data in PostgreSQL","Backlog ID: T05
+Scope: Proposed
+Replace or supplement in-memory DAO with Spring Data JPA; add migration scripts and preserve room/student relations.
+
+Acceptance criteria:
+AC1: Given/when Create room and student in DB profile; restart app. Then Both records and their association persist.
+AC2: Given/when Run migration on a fresh database. Then Required tables and unique/foreign-key constraints exist.
+
+Dependencies (backlog IDs): S07; T02
+Planned sprint: Sprint 6
+Source: Proposed; define migration plan before switching profiles
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","8","proposed","sprint-6","hh-t05"
+"54","Sub-task","53","Model JPA entities, repositories and constraints","Backlog ID: T05.1
+Scope: Proposed
+Implementation work for T05. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T05 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 6
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-6","hh-t05-1"
+"55","Sub-task","53","Create versioned migration and integration test","Backlog ID: T05.2
+Scope: Proposed
+Implementation work for T05. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T05 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 6
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-6","hh-t05-2"
+"56","Story","6","Restrict administrative writes","Backlog ID: S14
+Scope: Proposed
+As an administrator, I want authenticated access to writes so that unauthorized users cannot change records.
+
+Acceptance criteria:
+AC1: Given/when Unauthenticated client POSTs a room. Then Write denied with configured 401/redirect; no room created.
+AC2: Given/when Authenticated non-admin attempts update; admin repeats. Then Non-admin denied (403); admin can update successfully.
+
+Dependencies (backlog IDs): T05; S13
+Planned sprint: Sprint 7
+Source: Proposed; Spring Security; determine auth mechanism during refinement
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","5","proposed","sprint-7","hh-s14"
+"57","Sub-task","56","Configure Spring Security roles and credentials via environment","Backlog ID: S14.1
+Scope: Proposed
+Implementation work for S14. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S14 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 7
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-7","hh-s14-1"
+"58","Sub-task","56","Add authorization tests for API and UI","Backlog ID: S14.2
+Scope: Proposed
+Implementation work for S14. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent S14 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 7
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","","proposed","sprint-7","hh-s14-2"
+"59","Task","6","Harden allocation and deletion invariants","Backlog ID: T06
+Scope: Proposed
+Prevent double assignment, prohibited deletion and conflicting concurrent updates.
+
+Acceptance criteria:
+AC1: Given/when Submit two conflicting simultaneous assignments for the same student. Then At most one active assignment; invalid conflict is rejected without partial writes.
+AC2: Given/when Try deleting a room with a resident. Then Operation rejected; resident and room stay intact.
+
+Dependencies (backlog IDs): T05; S13
+Planned sprint: Sprint 7
+Source: Proposed; clarify capacity and reassignment rules
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","5","proposed","sprint-7","hh-t06"
+"60","Task","7","Set up CI in GitHub Actions","Backlog ID: T07
+Scope: Proposed
+Automate clean build and tests on pull requests and main pushes.
+
+Acceptance criteria:
+AC1: Given/when Open PR with passing tests. Then CI workflow checks out code, builds and tests successfully.
+AC2: Given/when Introduce a deliberately failing test on a temporary branch. Then CI reports failure and does not present successful check.
+
+Dependencies (backlog IDs): T01; T03
+Planned sprint: Sprint 8
+Source: Proposed
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","High","3","proposed","sprint-8","hh-t07"
+"61","Task","7","Containerize app and database","Backlog ID: T08
+Scope: Proposed
+Add Dockerfile and Docker Compose for application plus PostgreSQL; secrets supplied outside Git.
+
+Acceptance criteria:
+AC1: Given/when Start docker compose up --build on clean machine with env configured. Then App and DB become healthy; GET /rooms responds.
+AC2: Given/when Stop/restart services without deleting volume. Then Stored records persist.
+
+Dependencies (backlog IDs): T05; T01
+Planned sprint: Sprint 8
+Source: Proposed
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","5","proposed","sprint-8","hh-t08"
+"62","Sub-task","61","Create multi-stage Dockerfile","Backlog ID: T08.1
+Scope: Proposed
+Implementation work for T08. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T08 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 8
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","proposed","sprint-8","hh-t08-1"
+"63","Sub-task","61","Configure Compose, health checks and .env.example","Backlog ID: T08.2
+Scope: Proposed
+Implementation work for T08. Validate against parent acceptance criteria.
+
+Acceptance criteria:
+Parent T08 criteria fulfilled for this implementation step.
+
+Dependencies (backlog IDs): None
+Planned sprint: Sprint 8
+Source: Derived implementation plan; not an additional business requirement
+Evidence: Not verified
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","","proposed","sprint-8","hh-t08-2"
+"64","Task","7","Prepare portfolio documentation and release","Backlog ID: T09
+Scope: Proposed
+Write README setup, architecture diagram source, API examples, test run and release checklist.
+
+Acceptance criteria:
+AC1: Given/when Follow README from fresh checkout to running app. Then Documented commands work; assumptions and profile choices clear.
+AC2: Given/when Inspect repository before release. Then No committed secrets; architecture, API and test instructions match implementation.
+
+Dependencies (backlog IDs): T04; T07; T08; T06; S14
+Planned sprint: Sprint 8
+Source: Proposed
+Evidence: Not verified in current repository
+Definition of Done: D01 All agreed criteria pass; test evidence or review attached to issue. | D02 Changes follow existing Java/Spring architecture, naming and formatting; no unrelated diff. | D03 Relevant unit/integration tests pass locally and in CI when configured; regression tests included. | D04 Self-review for solo work; pull request and review evidence before merge where possible. | D05 Contract and UI behavior verified; API docs updated when endpoints change. | D06 No secrets committed; validation and permissions checked when applicable. | D07 Build succeeds; affected application flows verified on target environment. | D08 Issue linked to commit/PR, tests and dependencies; status Done only after evidence.","Medium","3","proposed","sprint-8","hh-t09"
