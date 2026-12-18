@@ -28,6 +28,11 @@ public class RoomMemory implements RoomDAO {
     }
 
     @Override
+    public Room addRoom(Room room) {
+        return null;
+    }
+
+    @Override
     public synchronized Room createRoom() {
         Room room;
         do {
